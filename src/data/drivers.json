@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Sasha",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Petya",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Vasya",
+    "available": true
+  }
+]
